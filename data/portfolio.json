@@ -1,0 +1,127 @@
+{
+  "profile": {
+    "name": "Natnael Serte",
+    "role": "Full-Stack Web Developer",
+    "bio": "I am a passionate and solution-oriented Full-Stack Web Developer with a strong focus on building secure, scalable, and user-friendly digital systems.",
+    "email": "nattysertse@gmail.com"
+  },
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "React",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        "Node.js",
+        "Express",
+        "PHP",
+        "MySQL"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "title": "Web Development",
+      "description": "Building responsive and interactive websites."
+    },
+    {
+      "title": "Backend Systems",
+      "description": "Secure and scalable server-side solutions."
+    },
+    {
+      "title": "New Service",
+      "description": "Description here"
+    },
+    {
+      "title": "New Service",
+      "description": "Description here"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Online Voting System",
+      "description": "Secure platform for digital elections.",
+      "tags": [
+        "PHP",
+        "MySQL",
+        "Security"
+      ]
+    },
+    {
+      "id": 1774789976848,
+      "title": "New Project",
+      "description": "Description",
+      "tags": [
+        "React"
+      ]
+    },
+    {
+      "id": 1774789983008,
+      "title": "New Project",
+      "description": "Description",
+      "tags": [
+        "React"
+      ]
+    },
+    {
+      "id": 1774789986159,
+      "title": "New Project",
+      "description": "Description",
+      "tags": [
+        "React"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "John Doe",
+      "role": "CEO, TechCorp",
+      "content": "Natnael is an exceptional developer who delivered our project ahead of schedule and with outstanding quality."
+    },
+    {
+      "name": "Jane Smith",
+      "role": "Product Manager",
+      "content": "His attention to detail and ability to solve complex problems is truly impressive. Highly recommended!"
+    }
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "company": "Tech Solutions Inc.",
+      "role": "Senior Full-Stack Developer",
+      "period": "2024 - Present",
+      "description": "Leading the development of secure e-commerce platforms and implementing biometric authentication systems."
+    },
+    {
+      "id": 2,
+      "company": "WebCraft Agency",
+      "role": "Full-Stack Developer",
+      "period": "2022 - 2024",
+      "description": "Developed responsive web applications and optimized database performance for high-traffic sites."
+    }
+  ],
+  "blog": [
+    {
+      "id": 1,
+      "title": "The Future of Web Security",
+      "excerpt": "Exploring the integration of blockchain and biometric authentication in modern web systems.",
+      "date": "2026-03-15",
+      "image": "https://picsum.photos/seed/security/800/500"
+    },
+    {
+      "id": 2,
+      "title": "Mastering React Performance",
+      "excerpt": "Tips and tricks for building blazing fast user interfaces with React and Vite.",
+      "date": "2026-03-10",
+      "image": "https://picsum.photos/seed/react/800/500"
+    }
+  ]
+}
